@@ -1,4 +1,5 @@
 <?php
+// esto por el momento 
 // index.php - Router simple.
 // Llama a /registro o /login (sin .php) si quieres, o usa directamente los archivos.
 
